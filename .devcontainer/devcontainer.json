@@ -1,0 +1,13 @@
+{
+  "name": "tiny-container",
+  "image": "mcr.microsoft.com/devcontainers/rust:latest",
+  "privileged": true,
+  "remoteUser": "root",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "rust-lang.rust-analyzer"
+      ]
+    }
+  },
+}
